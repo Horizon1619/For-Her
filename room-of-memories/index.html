@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#050817" />
+    <title>Room o' Memories</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-B51Iut0F.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CMv1M06m.css">
+  </head>
+  <body>
+    <canvas id="scene-canvas" aria-label="First-person 3D rooftop under the stars"></canvas>
+
+    <!-- 1. Opening Curtain + Loading Screen (exact welcome message, zero eyebrow badge) -->
+    <div id="curtain" class="curtain" role="dialog" aria-modal="true" aria-labelledby="curtain-title">
+      <div class="curtain-card">
+        <h1 id="curtain-title" class="curtain-title">Room o' Memories</h1>
+        <p class="curtain-subtitle">
+          Welcome to the Room of Memories. Take your seat, Enjoy the stars and Click on what's infront to see something Magical. ✨
+        </p>
+
+        <div id="loader-wrap" class="loader-wrap" aria-live="polite">
+          <div class="loader-track">
+            <div id="loader-fill" class="loader-fill"></div>
+          </div>
+          <p id="loader-text" class="loader-text">Preparing rooftop… 0%</p>
+        </div>
+
+        <button id="enter-btn" class="enter-btn" type="button" disabled>Loading…</button>
+      </div>
+    </div>
+
+    <!-- 2. Minimal Top HUD -->
+    <header id="top-hud" class="top-hud is-hidden">
+      <div id="memory-counter" class="glass-pill counter-pill" aria-live="polite">
+        <span class="counter-dot" aria-hidden="true"></span>
+        <span id="memory-counter-text">0 / 6 Memories</span>
+      </div>
+      <div class="hud-actions">
+        <button
+          id="weather-btn"
+          class="icon-btn"
+          type="button"
+          aria-label="Toggle rain"
+          title="Rain / Clear"
+        >
+          <span id="weather-icon" aria-hidden="true">🌧️</span>
+        </button>
+        <button
+          id="mute-btn"
+          class="icon-btn"
+          type="button"
+          aria-label="Toggle music"
+          title="Music On / Off"
+        >
+          <span id="mute-icon" aria-hidden="true">🎵</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 3. 3D-Flip Polaroid Viewer Modal -->
+    <div id="polaroid-modal" class="modal-backdrop is-hidden" role="dialog" aria-modal="true" aria-label="Polaroid memory viewer">
+      <button id="modal-close" class="modal-close icon-btn" type="button" aria-label="Close Polaroid">×</button>
+
+      <div class="modal-stage">
+        <button id="modal-prev" class="nav-arrow icon-btn" type="button" aria-label="Previous Polaroid">‹</button>
+
+        <div class="polaroid-scene">
+          <div id="polaroid-card" class="polaroid-card" tabindex="0" role="button" aria-label="Flip Polaroid to read caption">
+            <div class="polaroid-face polaroid-front">
+              <div class="polaroid-photo-wrap">
+                <img id="polaroid-img" class="polaroid-img" alt="Memory photograph" />
+              </div>
+              <div class="polaroid-front-footer">
+                <span id="polaroid-num" class="polaroid-num">01 / 06</span>
+                <span class="flip-hint">Tap to flip ↻</span>
+              </div>
+            </div>
+
+            <div class="polaroid-face polaroid-back">
+              <div class="polaroid-back-tape" aria-hidden="true"></div>
+              <p id="polaroid-caption" class="polaroid-caption"></p>
+              <span class="flip-hint flip-hint-back">Tap to see photo ↻</span>
+            </div>
+          </div>
+        </div>
+
+        <button id="modal-next" class="nav-arrow icon-btn" type="button" aria-label="Next Polaroid">›</button>
+      </div>
+
+      <button id="flip-btn" class="glass-pill flip-btn" type="button">Flip for Note ↻</button>
+    </div>
+
+    <!-- 4. Bottom Controls: Floating Move Joystick (Left) + Sit & Return Pills (Right) -->
+    <div id="joystick-zone" class="joystick-zone is-hidden" aria-label="Move joystick">
+      <div id="joystick-base" class="joystick-base">
+        <div id="joystick-knob" class="joystick-knob"></div>
+      </div>
+    </div>
+
+    <footer id="bottom-hud" class="bottom-hud bottom-hud-split is-hidden">
+      <button id="seat-btn" class="seat-btn" type="button">Sit &amp; Stargaze ✨</button>
+      <button id="return-btn" class="return-btn" type="button">Return! ✨</button>
+    </footer>
+
+    <!-- 5. Magical Farewell Overlay -->
+    <div id="farewell-overlay" class="farewell-overlay is-hidden" role="dialog" aria-modal="true" aria-labelledby="farewell-msg">
+      <div class="farewell-sparkles" aria-hidden="true"></div>
+      <div class="farewell-card">
+        <p id="farewell-msg" class="farewell-msg" data-text="I hope this was as Beautiful & Magical as You are ✨"></p>
+        <button id="farewell-back-btn" class="farewell-back-btn" type="button">Back</button>
+      </div>
+    </div>
+
+  </body>
+</html>

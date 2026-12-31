@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "title": "YOU FM",
+  "tracks": [
+    {
+      "id": "line-without-a-hook",
+      "title": "Line Without a Hook",
+      "artist": "Ricky Montgomery",
+      "mood": "Indie · Warm Vinyl",
+      "durationSec": 249.68,
+      "audioUrl": "./audio/line-without-a-hook.mp3",
+      "coverUrl": "./covers/line-without-a-hook.jpg",
+      "defaultFx": "tidal",
+      "dropTimeSec": 61.5,
+      "envelopeUrl": "./envelopes/line-without-a-hook.json",
+      "lyrics": []
+    },
+    {
+      "id": "chaand-baliyan",
+      "title": "Chaand Baliyan",
+      "artist": "Aditya A",
+      "mood": "Acoustic · Moonlit",
+      "durationSec": 103.29,
+      "audioUrl": "./audio/chaand-baliyan.mp3",
+      "coverUrl": "./covers/chaand-baliyan.jpg",
+      "defaultFx": "aurora",
+      "dropTimeSec": 28.0,
+      "envelopeUrl": "./envelopes/chaand-baliyan.json",
+      "lyrics": []
+    },
+    {
+      "id": "ik-kudi",
+      "title": "Ik Kudi",
+      "artist": "Shahid Mallya / Diljit Dosanjh",
+      "mood": "Udta Punjab · Soul",
+      "durationSec": 231.12,
+      "audioUrl": "./audio/ik-kudi.mp3",
+      "coverUrl": "./covers/ik-kudi.jpg",
+      "defaultFx": "bloom",
+      "dropTimeSec": 45.0,
+      "envelopeUrl": "./envelopes/ik-kudi.json",
+      "lyrics": []
+    },
+    {
+      "id": "ik-kudi-midnight-krishna",
+      "title": "Ik Kudi (Midnight Krishna RJ Master)",
+      "artist": "Midnight Krishna · Pre-Roll Mix",
+      "mood": "Late-Night FM · Special",
+      "durationSec": 245.34,
+      "audioUrl": "./audio/ik-kudi-midnight-krishna.mp3",
+      "coverUrl": "./covers/ik-kudi-midnight-krishna.jpg",
+      "defaultFx": "cosmos",
+      "dropTimeSec": null,
+      "envelopeUrl": "./envelopes/ik-kudi-midnight-krishna.json",
+      "lyrics": []
+    },
+    {
+      "id": "perfect-x-line-interlude",
+      "title": "Perfect × Line Without a Hook",
+      "artist": "Mashup / Interlude",
+      "mood": "Slow Burn · Interlude",
+      "durationSec": 15.0,
+      "audioUrl": "./audio/perfect-x-line-interlude.mp3",
+      "coverUrl": "./covers/perfect-x-line-interlude.jpg",
+      "defaultFx": "mercury",
+      "dropTimeSec": null,
+      "envelopeUrl": "./envelopes/perfect-x-line-interlude.json",
+      "lyrics": []
+    }
+  ]
+}
